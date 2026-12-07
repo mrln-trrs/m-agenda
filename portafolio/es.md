@@ -1,4 +1,5 @@
 ---
+id: dV87AgBMP0ywj7KVOWf6
 title: M-Agenda — planificador semanal de escritorio en Rust con lienzo vectorial y zoom
 excerpt: Planificador semanal de escritorio con lienzo vectorial continuo, nivel de detalle por zoom y exportación 16:9 a PDF y SVG. Estado experimental.
 status: draft

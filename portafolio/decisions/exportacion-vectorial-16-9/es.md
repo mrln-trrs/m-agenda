@@ -1,4 +1,5 @@
 ---
+id: wS6i3VImCN9Bgl0c7bef
 title: Exportación vectorial en 16:9 con encuadre automático
 excerpt: PDF y SVG sin imágenes rasterizadas, en una lámina 16:9 que cubre solo las horas con actividad.
 status: draft

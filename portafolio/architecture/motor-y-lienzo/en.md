@@ -1,9 +1,10 @@
 ---
+id: QWDlg2A8vYDvl1MCZzcF
 title: Coordinate engine and canvas
 excerpt: How the code is organized, how minutes are projected to pixels, and what is implemented and what is not.
 status: draft
 order: 1
-tags: [architecture, rust, egui]
+tags: [arquitectura, rust, egui]
 ---
 
 ## Modules

@@ -1,4 +1,5 @@
 ---
+id: MNrgNxCDPQhT9lbsomQm
 title: Nivel de detalle con histéresis
 excerpt: Tres niveles de detalle según la altura en píxeles, con una banda de ±3 px al cambiar de nivel.
 status: draft

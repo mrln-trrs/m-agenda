@@ -1,4 +1,5 @@
 ---
+id: QWDlg2A8vYDvl1MCZzcF
 title: Motor de coordenadas y lienzo
 excerpt: Cómo se organiza el código, cómo se proyectan los minutos a píxeles y qué hay implementado y qué no.
 status: draft

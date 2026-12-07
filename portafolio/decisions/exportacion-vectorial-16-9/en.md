@@ -1,9 +1,10 @@
 ---
+id: wS6i3VImCN9Bgl0c7bef
 title: Vector 16:9 export with automatic framing
 excerpt: PDF and SVG with no raster images, on a 16:9 sheet that covers only the hours with activity.
 status: draft
 order: 2
-tags: [decision, export, pdf, svg]
+tags: [decisión, exportación, pdf, svg]
 ---
 
 ## Context

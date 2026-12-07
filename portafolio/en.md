@@ -1,4 +1,5 @@
 ---
+id: dV87AgBMP0ywj7KVOWf6
 title: M-Agenda — desktop weekly planner in Rust with a vector canvas and zoom
 excerpt: Desktop weekly planner with a continuous vector canvas, zoom-based level of detail and 16:9 export to PDF and SVG. Experimental status.
 status: draft

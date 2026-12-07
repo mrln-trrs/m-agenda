@@ -1,9 +1,10 @@
 ---
+id: MNrgNxCDPQhT9lbsomQm
 title: Level of detail with hysteresis
 excerpt: Three levels of detail based on pixel height, with a ±3 px band when switching levels.
 status: draft
 order: 1
-tags: [decision, zoom, interface]
+tags: [decisión, zoom, interfaz]
 ---
 
 ## Context
